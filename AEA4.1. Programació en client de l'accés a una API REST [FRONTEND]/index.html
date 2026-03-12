@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<head>
+    <title>Aplicació de Gestió d'Usuaris</title>
+</head>
+
+<body>
+
+    <h1>Aplicació de Gestió d'Usuaris</h1>
+
+    <!-- Botó per Obtenir Tots els Usuaris -->
+    <button type= "button" class= "btn btn-success" id="get-users-btn">Obtenir Tots els Usuaris</button>
+
+    <!-- Div per Mostrar els Resultats -->
+    <div id="results"></div>
+
+    <hr>
+
+    <!-- Camps per Introduir les Dades del Nou Usuari -->
+    <h2>Crear un Nou Usuari</h2>
+    <input type="text" id="username" placeholder="Nom d'Usuari">
+    <input type="text" id="nom" placeholder="Nom">
+    <input type="text" id="cognom" placeholder="Cognom">
+    <select id="nivell">
+        <option value="usuari">Usuari</option>
+        <option value="admin">Admin</option>
+    </select>
+    <button type= " button" class= "btn btn-success" id="create-user-btn">Crear Usuari</button>
+
+    <hr>
+
+    <!-- Camps per Actualitzar les Dades de l'Usuari -->
+    <h2>Actualitzar un Usuari Existent</h2>
+    <input type="number" id="update-id" placeholder="ID de l'Usuari a Actualitzar">
+    <input type="text" id="new-username" placeholder="Nou Nom d'Usuari">
+    <input type="text" id="new-nom" placeholder="Nou Nom">
+    <input type="text" id="new-cognom" placeholder="Nou Cognom">
+    <select id="new-nivell">
+        <option value="usuari">Usuari</option>
+        <option value="admin">Admin</option>
+    </select>
+    <button type= " button" class= "btn btn-success" id="update-user-btn">Actualitzar Usuari</button>
+
+    <hr>
+
+    <!-- Camp per Esborrar Usuari -->
+    <h2>Esborrar un Usuari</h2>
+    <input type="number" id="delete-id" placeholder="ID de l'Usuari a Esborrar">
+    <button type= " button" class= "btn btn-success" id="delete-user-btn">Esborrar Usuari</button>
+
+    <!-- Fitxer JavaScript -->
+    <script src="app.js"></script>
+
+</body>
+
+</html>

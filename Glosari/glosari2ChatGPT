@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Glosario Tecnológico</title>
+<style>
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f4f8;
+    color: #333;
+    margin: 0;
+    padding: 0 20px;
+  }
+  header {
+    text-align: center;
+    padding: 40px 20px 20px;
+    background: #4a90e2;
+    color: white;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+  }
+  header h1 {
+    margin: 0;
+    font-weight: 700;
+    letter-spacing: 2px;
+  }
+  .glossary {
+    max-width: 900px;
+    margin: 40px auto;
+    background: white;
+    border-radius: 10px;
+    padding: 30px 40px;
+    box-shadow: 0 8px 25px rgba(74, 144, 226, 0.2);
+  }
+  .term {
+    margin-bottom: 25px;
+  }
+  .term h2 {
+    color: #4a90e2;
+    font-size: 1.5rem;
+    margin-bottom: 6px;
+    border-bottom: 2px solid #4a90e2;
+    display: inline-block;
+    padding-bottom: 4px;
+  }
+  .term p {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #555;
+  }
+  footer {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+    font-size: 0.9rem;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 0 10px;
+    }
+    .glossary {
+      padding: 20px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Glosario Tecnológico</h1>
+</header>
+
+<section class="glossary">
+
+  <div class="term">
+    <h2>IDE</h2>
+    <p>Entorno de Desarrollo Integrado: software que proporciona herramientas completas para programar, compilar y depurar código.</p>
+  </div>
+
+  <div class="term">
+    <h2>IT</h2>
+    <p>Tecnologías de la Información: conjunto de recursos tecnológicos para el manejo y procesamiento de información.</p>
+  </div>
+
+  <div class="term">
+    <h2>OT</h2>
+    <p>Tecnología Operativa: hardware y software que controlan y monitorean dispositivos físicos y procesos industriales.</p>
+  </div>
+
+  <div class="term">
+    <h2>Núvol</h2>
+    <p>Computación en la nube: uso de servidores remotos para almacenar, gestionar y procesar datos a través de Internet.</p>
+  </div>
+
+  <div class="term">
+    <h2>IoT</h2>
+    <p>Internet de las cosas: red de objetos físicos conectados a Internet que recopilan y comparten datos.</p>
+  </div>
+
+  <div class="term">
+    <h2>BigData</h2>
+    <p>Conjunto de técnicas para procesar y analizar grandes volúmenes de datos complejos y variados.</p>
+  </div>
+
+  <div class="term">
+    <h2>BLOCKCHAIN</h2>
+    <p>Tecnología de registro distribuido que permite mantener un historial seguro y transparente de transacciones.</p>
+  </div>
+
+  <div class="term">
+    <h2>ERP</h2>
+    <p>Sistema de planificación de recursos empresariales que integra procesos internos y datos de una organización.</p>
+  </div>
+
+  <div class="term">
+    <h2>CRM</h2>
+    <p>Gestión de relaciones con clientes: software para administrar interacciones y mejorar relaciones comerciales.</p>
+  </div>
+
+  <div class="term">
+    <h2>ASG</h2>
+    <p>Ambiental, Social y de Gobernanza: criterios para evaluar prácticas responsables y sostenibles de una empresa.</p>
+  </div>
+
+  <div class="term">
+    <h2>CSS</h2>
+    <p>Hojas de estilo en cascada: lenguaje que define la presentación y diseño de documentos HTML.</p>
+  </div>
+
+  <div class="term">
+    <h2>HTML</h2>
+    <p>Lenguaje de marcado para crear la estructura y contenido básico de páginas web.</p>
+  </div>
+
+  <div class="term">
+    <h2>JAVASCRIPT</h2>
+    <p>Lenguaje de programación que permite crear interactividad y dinamismo en las páginas web.</p>
+  </div>
+
+  <div class="term">
+    <h2>AJAX</h2>
+    <p>Técnica para actualizar partes de una página web sin recargarla completamente, mejorando la experiencia del usuario.</p>
+  </div>
+
+  <div class="term">
+    <h2>JSON</h2>
+    <p>Formato ligero de intercambio de datos basado en texto, fácil de leer y escribir para humanos y máquinas.</p>
+  </div>
+
+  <div class="term">
+    <h2>API</h2>
+    <p>Interfaz de programación de aplicaciones que permite la comunicación entre diferentes software o servicios.</p>
+  </div>
+
+</section>
+
+<footer>
+  &copy; 2025 Glosario Tecnológico
+</footer>
+
+</body>
+</html>
